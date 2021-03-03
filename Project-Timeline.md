@@ -2,7 +2,7 @@
 ### Overall design 
 * Decide on overall tech stack (done?)
 * Brainstorming design/features (done?)
-* create plan on what MVP will be
+* Design docs/MVP 1 plan
  
 ## Milestone 2
 ### Frontend 
