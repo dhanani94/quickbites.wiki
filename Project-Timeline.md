@@ -3,9 +3,14 @@
 * Decide on overall tech stack (done?)
 * Brainstorming design/features (done?)
 * Design docs/MVP 1 plan
- 
+* Frontend prototype
+
 ## Milestone 2
 ### Frontend 
+* setup project and install core packages
+* setup boilerplate code
+* first draft based on prototype
+* design system written
 
 ### Backend
 * create code template  
@@ -13,6 +18,10 @@
 * dummy API endpoints established
 
 ## Milestone 3
+### Frontend
+* styling
+
+
 ### Backend
 * establish database/migration/ORMs 
 * finish up API endpoints
