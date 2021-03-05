@@ -24,6 +24,7 @@ Pages:
 
 - settings
   - define categories
+  - set multi-add mode by default
   - choose default page on start
   - light/dark mode
   - change password
