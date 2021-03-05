@@ -3,6 +3,8 @@
 Pages:
 
 - login
+  - enter email
+  - enter password
 
 - quick entry
   - enter a meal manually
