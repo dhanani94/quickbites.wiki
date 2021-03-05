@@ -3,7 +3,7 @@
 * Decide on overall tech stack (done?)
 * Brainstorming design/features (done?)
 * Design docs/MVP 1 plan
-* [Frontend prototype](https://framer.com/projects/Wireframing--Fyw8IsShOdtbWqyg8gc9-8SLz8) 
+* [Frontend prototype](https://framer.com/share/quick-bites--zCNleRGGLO2pbrSV9J6O/YxhAi1VC4) 
 
 ## Milestone 2
 ### Frontend 
