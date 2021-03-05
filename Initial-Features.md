@@ -1,4 +1,4 @@
-[Framer Prototype](https://framer.com/projects/Wireframing--Fyw8IsShOdtbWqyg8gc9-8SLz8) 
+[Framer Prototype](https://framer.com/share/quick-bites--zCNleRGGLO2pbrSV9J6O/YxhAi1VC4) 
 
 Pages:
 
